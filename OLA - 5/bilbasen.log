@@ -1,0 +1,140 @@
+
+Attaching package: ‘dplyr’
+
+The following objects are masked from ‘package:stats’:
+
+    filter, lag
+
+The following objects are masked from ‘package:base’:
+
+    intersect, setdiff, setequal, union
+
+$frameId
+[1] "A00A511EEFE135E0F3A3177BDF4DD163"
+
+$loaderId
+[1] "B7A7DF4FABAF81B4E54FF8EB2B3D9824"
+
+$isDownload
+[1] FALSE
+
+Trin 1: Scraper side 1 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=1
+Trin 1: Scraper side 2 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=2
+Trin 1: Scraper side 3 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=3
+Trin 1: Scraper side 4 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=4
+Trin 1: Scraper side 5 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=5
+Trin 1: Scraper side 6 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=6
+Trin 1: Scraper side 7 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=7
+Trin 1: Scraper side 8 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=8
+Trin 1: Scraper side 9 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=9
+Trin 1: Scraper side 10 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=10
+Trin 1: Scraper side 11 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=11
+Trin 1: Scraper side 12 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=12
+Trin 1: Scraper side 13 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=13
+Trin 1: Scraper side 14 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=14
+Trin 1: Scraper side 15 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=15
+Trin 1: Scraper side 16 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=16
+Trin 1: Scraper side 17 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=17
+Trin 1: Scraper side 18 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=18
+Trin 1: Scraper side 19 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=19
+Trin 1: Scraper side 20 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=20
+Trin 1: Scraper side 21 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=21
+Trin 1: Scraper side 22 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=22
+Trin 1: Scraper side 23 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=23
+[1] TRUE
+[1] "Trin 1 fuldført. Fandt 639 biler."
+[2026-12-06 12:02:07.501195] Kørsel fuldført | Scrapet: 639 | Nye: 639 | Prisændringer: 0 | Solgt: 0
+
+Attaching package: ‘dplyr’
+
+The following objects are masked from ‘package:stats’:
+
+    filter, lag
+
+The following objects are masked from ‘package:base’:
+
+    intersect, setdiff, setequal, union
+
+$frameId
+[1] "5973F693DC645E1393F64E8ADAAD7716"
+
+$loaderId
+[1] "57C661F57054C442A3D13E84F6C24139"
+
+$isDownload
+[1] FALSE
+
+Trin 1: Scraper side 1 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=1
+Trin 1: Scraper side 2 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=2
+Trin 1: Scraper side 3 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=3
+Trin 1: Scraper side 4 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=4
+Trin 1: Scraper side 5 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=5
+Trin 1: Scraper side 6 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=6
+Trin 1: Scraper side 7 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=7
+Trin 1: Scraper side 8 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=8
+Trin 1: Scraper side 9 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=9
+Trin 1: Scraper side 10 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=10
+Trin 1: Scraper side 11 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=11
+Trin 1: Scraper side 12 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=12
+Trin 1: Scraper side 13 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=13
+Trin 1: Scraper side 14 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=14
+Trin 1: Scraper side 15 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=15
+Trin 1: Scraper side 16 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=16
+Trin 1: Scraper side 17 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=17
+Trin 1: Scraper side 18 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=18
+Trin 1: Scraper side 19 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=19
+Trin 1: Scraper side 20 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=20
+Trin 1: Scraper side 21 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=21
+Trin 1: Scraper side 22 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=22
+Trin 1: Scraper side 23 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=23
+[1] TRUE
+[1] "Trin 1 fuldført. Fandt 634 biler."
+[1] 6
+[2026-12-07 08:03:48.295527] Kørsel fuldført | Scrapet: 634 | Nye: 1 | Prisændringer: 10 | Solgt: 6
+
+Attaching package: ‘dplyr’
+
+The following objects are masked from ‘package:stats’:
+
+    filter, lag
+
+The following objects are masked from ‘package:base’:
+
+    intersect, setdiff, setequal, union
+
+$frameId
+[1] "11B9B2E9361159A6F10278FE2A7C82FF"
+
+$loaderId
+[1] "0C940E5BE23CE9FF67856FF16A2CAC28"
+
+$isDownload
+[1] FALSE
+
+Trin 1: Scraper side 1 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=1
+Trin 1: Scraper side 2 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=2
+Trin 1: Scraper side 3 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=3
+Trin 1: Scraper side 4 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=4
+Trin 1: Scraper side 5 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=5
+Trin 1: Scraper side 6 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=6
+Trin 1: Scraper side 7 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=7
+Trin 1: Scraper side 8 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=8
+Trin 1: Scraper side 9 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=9
+Trin 1: Scraper side 10 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=10
+Trin 1: Scraper side 11 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=11
+Trin 1: Scraper side 12 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=12
+Trin 1: Scraper side 13 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=13
+Trin 1: Scraper side 14 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=14
+Trin 1: Scraper side 15 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=15
+Trin 1: Scraper side 16 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=16
+Trin 1: Scraper side 17 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=17
+Trin 1: Scraper side 18 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=18
+Trin 1: Scraper side 19 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=19
+Trin 1: Scraper side 20 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=20
+Trin 1: Scraper side 21 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=21
+Trin 1: Scraper side 22 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=22
+Trin 1: Scraper side 23 - https://www.bilbasen.dk/brugt/bil/polestar?fuel=3&includeengroscvr=true&includeleasing=false&page=23
+[1] TRUE
+[1] "Trin 1 fuldført. Fandt 647 biler."
+[1] 9
+[2026-12-08 08:03:44.443295] Kørsel fuldført | Scrapet: 647 | Nye: 21 | Prisændringer: 16 | Solgt: 9
